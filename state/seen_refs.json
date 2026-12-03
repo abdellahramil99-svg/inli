@@ -1,5 +1,11 @@
 {
   "initialized": true,
-  "seen_refs": [],
-  "last_heartbeat": "2026-12-02-10"
+  "seen_refs": [
+    "441-3071-4239",
+    "PRV-320940",
+    "PRV-327133",
+    "PRV-376867",
+    "PRV-385160"
+  ],
+  "last_heartbeat": "2026-12-03-12"
 }
