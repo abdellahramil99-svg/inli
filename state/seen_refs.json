@@ -1,11 +1,8 @@
 {
   "initialized": true,
   "seen_refs": [
-    "441-3068-3777",
     "PRV-320938",
-    "PRV-335769",
-    "PRV-350283",
-    "PRV-386340"
+    "PRV-350283"
   ],
   "last_heartbeat": "2026-12-08-12"
 }
