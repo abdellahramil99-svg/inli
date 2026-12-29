@@ -1,5 +1,8 @@
 {
   "initialized": true,
-  "seen_refs": [],
+  "seen_refs": [
+    "PRV-053417",
+    "PRV-306976"
+  ],
   "last_heartbeat": "2026-12-28-17"
 }
